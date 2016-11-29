@@ -502,6 +502,9 @@ div.button-download a:hover {
     color: #40E0D0;
 }
 
+.button-group:focus, .text:focus, .icon-cv:focus{
+  outline:0;
+}
 
 /*/ start count stats /*/
 
@@ -801,6 +804,9 @@ div.button-weblink {
     text-align: center;
 }
 
+.portfolio-tag:focus, .portfolio-tags:focus{
+  outline:0;
+}
 
 /*/ end work portfolio /*/
 
