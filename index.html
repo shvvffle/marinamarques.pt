@@ -2,272 +2,665 @@
 <html lang="en">
 
 <head>
-  <meta charset="utf-8">
-  <title>Marina Marques | Senior Frontend Engineer</title>
-  <meta name="description" content="Senior Frontend Engineer with an interest in product. Based in Lisbon, Portugal.">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#9AD0EE">
-  <link rel="icon" href="favicon.ico" sizes="32x32">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;900&display=swap">
-  <link rel="stylesheet" href="css/main.css">
-  <!-- heap analytics -->
-  <script type="text/javascript">
-  window.heap = window.heap || [], heap.load = function(e, t) {
-      window.heap.appid = e, window.heap.config = t = t || {};
-      var r = t.forceSSL || "https:" === document.location.protocol,
-          a = document.createElement("script");
-      a.type = "text/javascript", a.async = !0, a.src = (r ? "https:" : "http:") + "//cdn.heapanalytics.com/js/heap-" + e + ".js";
-      var n = document.getElementsByTagName("script")[0];
-      n.parentNode.insertBefore(a, n);
-      for (var o = function(e) {
-              return function() {
-                  heap.push([e].concat(Array.prototype.slice.call(arguments, 0)))
-              }
-          }, p = ["addEventProperties", "addUserProperties", "clearEventProperties", "identify", "removeEventProperty", "setEventProperties", "track", "unsetEventProperty"], c = 0; c < p.length; c++) heap[p[c]] = o(p[c])
-  };
-  heap.load("3800196545");
-  </script>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <title>Marina Marques | Front-End Developer</title>
+    <meta name="description" content="I'm a front-end developer based in Lisbon, Portugal.
+                Avid self-learner, proactive, organized and dedicated to everything I do.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- icon -->
+    <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
+    <link href="favicon.ico" rel="shortcut icon">
+    <link rel="icon" type="image/png" href="favicon-32x32.png" sizes="32x32" />
+    <!-- css -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:400,700|Montserrat:400,700">
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css" integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/main.css">
+    <!-- heap analytics -->
+    <script type="text/javascript">
+    window.heap = window.heap || [], heap.load = function(e, t) {
+        window.heap.appid = e, window.heap.config = t = t || {};
+        var r = t.forceSSL || "https:" === document.location.protocol,
+            a = document.createElement("script");
+        a.type = "text/javascript", a.async = !0, a.src = (r ? "https:" : "http:") + "//cdn.heapanalytics.com/js/heap-" + e + ".js";
+        var n = document.getElementsByTagName("script")[0];
+        n.parentNode.insertBefore(a, n);
+        for (var o = function(e) {
+                return function() {
+                    heap.push([e].concat(Array.prototype.slice.call(arguments, 0)))
+                }
+            }, p = ["addEventProperties", "addUserProperties", "clearEventProperties", "identify", "removeEventProperty", "setEventProperties", "track", "unsetEventProperty"], c = 0; c < p.length; c++) heap[p[c]] = o(p[c])
+    };
+    heap.load("3800196545");
+    </script>
 </head>
 
 <body>
-  <a class="skip" href="#main">Skip to content</a>
-
-  <header class="hero" id="top">
-    <nav aria-label="Main">
-      <a class="logo" href="#top"><img src="img/logo.svg" alt="Marina Marques, home" width="60" height="64"></a>
-      <ul>
-        <li><a href="#parts">Pieces</a></li>
-        <li><a href="#steps">Steps</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#sets">Other sets</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-    <div class="hero-body">
-      <div class="hero-text">
-        <h1>Marina Marques</h1>
-        <p>Senior Frontend Engineer with an interest in product.</p>
-        <p class="hero-note">Based in Lisbon, Portugal. I like building things, understanding how they work and figuring out how to make them better.</p>
-        <div class="buttons">
-          <a class="button button-dark" href="#steps">See how it's built</a>
-          <button class="button button-yellow" type="button" id="build" hidden>Build it again</button>
-        </div>
-      </div>
-      <svg class="hero-castle" id="castle" viewBox="-186 -168 372 392" role="img" aria-label="A toy brick castle: yellow walls, green towers and a red keep with a flag"></svg>
+    <!-- START PRELOADER -->
+    <div id="preloader">
+        <div id="status">&nbsp;</div>
     </div>
-  </header>
-
-  <main id="main">
-    <section class="white" id="parts">
-      <h2>What's in the box</h2>
-      <div class="parts">
-        <article>
-          <svg data-brick="product" viewBox="-38 -26 110 90" aria-hidden="true"></svg>
-          <h3>Product</h3>
-          <p>I enjoy being involved in the whole process, from understanding a problem and exploring ideas to building a solution and seeing how people use it.</p>
-        </article>
-        <article>
-          <svg data-brick="frontend" viewBox="-38 -26 110 90" aria-hidden="true"></svg>
-          <h3>Frontend</h3>
-          <p>Most of my experience is in frontend development, with a particular interest in architecture, design systems and building things that are easy to use and maintain.</p>
-        </article>
-        <article>
-          <svg data-brick="quality" viewBox="-38 -26 110 90" aria-hidden="true"></svg>
-          <h3>Performance and quality</h3>
-          <p>I care about how software feels to use, how it behaves under the hood and how easy it is for someone else to work on.</p>
-        </article>
-        <article>
-          <svg data-brick="ai" viewBox="-38 -26 110 90" aria-hidden="true"></svg>
-          <h3>AI and engineering</h3>
-          <p>I'm interested in exploring how AI can help us build software, both as part of the products we create and as a tool in our everyday work.</p>
-        </article>
-      </div>
-    </section>
-
-    <section id="steps">
-      <h2>Experience, step by step</h2>
-      <p class="intro">I started with websites. Things got a little more complicated.</p>
-      <ol class="steps">
-        <li class="step">
-          <div class="step-picture">
-            <span class="number" aria-hidden="true">1</span>
-            <svg data-step="1" viewBox="-186 -168 372 392" aria-hidden="true"></svg>
-          </div>
-          <div class="step-text">
-            <h3>Páginas Amarelas</h3>
-            <p class="role">Frontend Developer / Internal Communication Technician</p>
-            <p class="dates">2013 – May 2015</p>
-            <p>My first job as a developer. I built websites for small businesses, working with responsive design, SEO and content creation, and helped new colleagues get started.</p>
-            <p>I later moved into internal communications, where I worked on the company's intranet, email campaigns and e-learning platforms.</p>
-          </div>
-        </li>
-        <li class="step">
-          <div class="step-picture">
-            <span class="number" aria-hidden="true">2</span>
-            <svg data-step="2" viewBox="-186 -168 372 392" aria-hidden="true"></svg>
-          </div>
-          <div class="step-text">
-            <h3>BNP Paribas</h3>
-            <p class="role">Frontend Developer / Team Leader</p>
-            <p class="dates">May 2015 – April 2017</p>
-            <p>I joined as an intern, developing websites and mobile applications, and eventually took on the responsibility of leading a small development team.</p>
-            <p>Alongside development, I worked on project coordination, content management and analytics. It gave me the opportunity to experience a different side of engineering before deciding to return to a more hands-on role.</p>
-          </div>
-        </li>
-        <li class="step">
-          <div class="step-picture">
-            <span class="number" aria-hidden="true">3</span>
-            <svg data-step="3" viewBox="-186 -168 372 392" aria-hidden="true"></svg>
-          </div>
-          <div class="step-text">
-            <h3>Sherpany by Datasite</h3>
-            <p class="role">Junior to Senior Software Engineer</p>
-            <p class="dates">April 2017 – Present</p>
-            <p>I joined Sherpany as a junior frontend developer, working on software for board and executive meetings. Both the product and my role have changed quite a bit since then.</p>
-            <p>Over the years, I've worked on features, frontend architecture, design systems and performance improvements.</p>
-            <p>Some of the projects I've been involved in include an application-wide caching strategy that reduced API requests by 31%, a migration of a UI library to a shared design system and an AI-powered feature that I worked on from the initial product proposal through to release.</p>
-            <p>I've also been involved in defining frontend conventions and interviewing engineers.</p>
-            <p>These days, I'm part of the Growth team, where I get to spend more time exploring the relationship between engineering, product and how people use our software.</p>
-          </div>
-        </li>
-      </ol>
-    </section>
-
-    <section class="dark" id="about">
-      <div class="about">
-        <img src="img/portrait.svg" alt="Marina as a yellow toy figure with a red beanie over bleached hair, a white earring, black tattoos and a white t-shirt, holding up a red brick" width="920" height="920" loading="lazy">
-        <div>
-          <h2>About the builder</h2>
-          <p>My introduction to code was through MySpace. I wanted to change the way my profile looked and somehow ended up spending entire evenings playing around with HTML and CSS.</p>
-          <p>I've always enjoyed creating things, whether that's writing, building a website or working on a little project that may or may not ever see the light of day.</p>
-          <p>One of the things I enjoy most about software development is that there's always something new to learn. I like understanding how things work, asking questions and exchanging ideas with people who approach problems differently.</p>
+    <!-- END PRELOADER -->
+    <!-- Return to Top -->
+    <a href="javascript:" id="return-to-top"><span class="fas fa-arrow-up" aria-hidden="true"></span></a>
+    <!-- navigation -->
+    <!-- start Fixed navbar -->
+    <nav class="navbar navbar-inverse navbar-fixed-top">
+        <div class="container-fluid">
+            <!-- Brand and toggle get grouped for mobile display -->
+            <div class="navbar-header">
+                <a class="navbar-brand" href="#about">
+                    <img alt="Marina Marques" class="navbar-brand" src="img/marina_marques_logo.png">
+                </a>
+                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#ResponsiveNav">
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+            </div>
+            <!-- Collect the nav links, forms, and other content for toggling -->
+            <div class="collapse navbar-collapse navbar-right" id="ResponsiveNav">
+                <ul class="nav navbar-nav">
+                    <li><a href="#about-me" class="page-scroll">ABOUT</a></li>
+                    <li><a href="#portfolio" class="page-scroll">PORTFOLIO</a></li>
+                    <li><a href="#services" class="page-scroll">SERVICES</a></li>
+                    <li><a href="#appearances" class="page-scroll">APPEARANCES</a></li>
+                    <li><a href="#contact" class="page-scroll">CONTACT</a></li>
+                </ul>
+            </div>
+            <!-- end collapse -->
         </div>
-      </div>
+        <!-- end container fluid -->
+    </nav>
+    <!-- end navigation -->
+    <!-- intro header -->
+    <header class="intro">
+        <div class="intro-body">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-8 col-md-offset-2">
+                        <!-- start typer hello  -->
+                        <div class="brand-heading">
+                            <span class="txt-rotate" data-period="100" data-rotate='[ "Hello,", "Olá,", "Hallo,", "Salut,", "Ciao,", "Hola,", "Hej," ]'></span>
+                        </div>
+                        <!-- end typer hello -->
+                        <p class="intro-text">my name is Marina Marques.
+                            <br> I'm a <strong>front-end developer</strong> based in the beautiful city of <span class="city">Lisbon</span>, Portugal.</p>
+                        <!-- start mouse wrap -->
+                        <div class="mouse-warp">
+                            <a href="#mouse-here" class="page-scroll">
+                                <div class="mouse">
+                                    <div class="scroll"></div>
+                                </div>
+                            </a>
+                        </div>
+                        <!-- end mouse wrap -->
+                    </div>
+                    <!-- end column wrapping -->
+                </div>
+                <!-- end row header -->
+            </div>
+            <!-- end container header -->
+        </div>
+        <!-- end intro body -->
+    </header>
+    <!-- end intro header -->
+    <div id="mouse-here"></div>
+    <!-- only for mouse to fall before the start of the section -->
+    <!-- start about me -->
+    <section id="about-me">
+        <div class="container">
+            <div class="row">
+                <h2>ABOUT</h2>
+                <div class="col-lg-6 about-intro">
+                    <div class="about-inner">
+                        <div class="about-ct">
+                            <img src="img/mm_info.jpg" alt="Marina Marques" class="img-responsive">
+                            <div class="textbox-about hidden-xs">
+                                <div class="btn button-social">
+                                    <a href="http://codepen.io/shvvffle/" target="_blank" alt="CodePen profile"><span class="fab fa-codepen" aria-hidden="true"></span></a>
+                                    <a href="https://pt.linkedin.com/in/marinamarques9" alt="LinkedIn profile" target="_blank"><span class="fab fa-linkedin" aria-hidden="true"></span></a>
+                                    <a href="https://github.com/shvvffle" target="_blank" alt="GitHub profile"><span class="fab fa-github" aria-hidden="true"></span></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 about-intro-text">
+                    <p>I'm a <span>front-end developer</span> (fancy name to say that I architect and develop websites and applications).
+                        <br> My first experience with code was at the time everybody had a MySpace profile. I remember struggling with finding the way to change the background-color and have flashy text. I used to spend hours trying to customize it and couldn't even seem to see the time get by. The excitement of having the power to structure pages on my own was amazing. It's just like lego. You start piece by piece, nobody understands what you're building and tada... you have a castle.
+                        <br> Here's to building castles with code! <span class="fas fa-beer" aria-hidden="true"></span></p>
+                    <div class="button-group">
+                        <div class="text">Download CV</div>
+                        <div class="icon-cv"><a href="assets/Marina-Marques_CV.pdf" alt="Marina Marques CV" target="_blank"><span class="fas fa-arrow-circle-down" aria-hidden="true"></span></a></div>
+                    </div>
+                </div>
+            </div>
+            <!-- end row about -->
+        </div>
+        <!-- end container about -->
+        <!-- start count stats -->
+        <section id="counter-stats">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-3 stats">
+                        <span class="fas fa-code" aria-hidden="true"></span>
+                        <div class="counter" data-count="900000">0</div>
+                        <h5>Lines of code</h5>
+                    </div>
+                    <div class="col-lg-3 stats">
+                        <span class="fas fa-check" aria-hidden="true"></span>
+                        <div class="counter" data-count="280">0</div>
+                        <h5>Projects done</h5>
+                    </div>
+                    <div class="col-lg-3 stats">
+                        <span class="fas fa-user" aria-hidden="true"></span>
+                        <div class="counter" data-count="75">0</div>
+                        <h5>Happy clients</h5>
+                    </div>
+                    <div class="col-lg-3 stats">
+                        <span class="fas fa-coffee" aria-hidden="true"></span>
+                        <div class="counter" data-count="999">0</div>
+                        <h5>Cups of coffee</h5>
+                    </div>
+                </div>
+                <!-- end row counter stats -->
+            </div>
+            <!-- end container counter stats -->
+        </section>
+        <!-- end cont stats -->
     </section>
-
-    <section class="yellow" id="sets">
-      <h2>Other sets I've built</h2>
-      <p class="intro">A few things I've made outside of work. Some started with a problem I wanted to solve, others simply because I was curious.</p>
-      <div class="cards">
-        <article class="card">
-          <a href="https://letterboxdstats.app/" target="_blank" rel="noopener">
-            <img src="img/work-letterboxdstats.jpg" alt="LetterboxdStats home page: Letterboxd stats that actually matter" width="960" height="540" loading="lazy">
-            <h3>LetterboxdStats</h3>
-          </a>
-          <p>A little project that combines my interests in cinema and data. Upload your Letterboxd export to explore your viewing habits and discover more about the films you've watched.</p>
-          <p>Free to use, no account needed.</p>
-          <p class="tools">Built with React, TypeScript and Cloudflare Workers.</p>
-        </article>
-        <article class="card">
-          <a href="https://goodreadstats.app/" target="_blank" rel="noopener">
-            <img src="img/work-goodreadstats.jpg" alt="GoodreadStats demo page with the reader type The Bestseller Hunter" width="960" height="540" loading="lazy">
-            <h3>GoodreadStats</h3>
-          </a>
-          <p>The same idea, but for books. Explore your reading habits, favourite authors and that ever-growing list of books you intend to read.</p>
-          <p class="tools">Built with React, TypeScript, Tailwind CSS and the Open Library API.</p>
-        </article>
-        <article class="card">
-          <a href="https://toddlerwordle.netlify.app/" target="_blank" rel="noopener">
-            <img src="img/work-palavrinha.jpg" alt="Palavrinha, a word game with a picture clue, a four-letter board and a big keyboard" width="960" height="540" loading="lazy">
-            <h3>Palavrinha</h3>
-          </a>
-          <p>A Portuguese word game for young children, inspired by Wordle. It uses pictures as clues so children can play even before they learn to read.</p>
-          <p class="tools">Built with HTML, CSS and JavaScript.</p>
-        </article>
-        <article class="card">
-          <a href="https://duramater.netlify.app/" target="_blank" rel="noopener">
-            <img src="img/work-duramater.jpg" alt="Pink page with a red drawing of a brain and the name Dura Mater" width="960" height="540" loading="lazy">
-            <h3>Dura Mater</h3>
-          </a>
-          <p>A website for a music project from Lisbon. Its name comes from one of the membranes surrounding the brain, which inspired the layered scrolling experience.</p>
-          <p class="tools">Built with HTML, CSS and JavaScript.</p>
-        </article>
-        <article class="card">
-          <a href="https://use-text-selection.netlify.app/" target="_blank" rel="noopener">
-            <img src="img/work-usetextselection.jpg" alt="Demo of the hook with a small tooltip above the selected text" width="960" height="540" loading="lazy">
-            <h3>useTextSelection</h3>
-          </a>
-          <p>An open-source React hook for displaying a tooltip above selected text, without additional dependencies.</p>
-          <p class="tools">Built with React and TypeScript.</p>
-        </article>
-        <article class="card">
-          <a href="https://shvvffle.github.io/areyoufeelinglow/" target="_blank" rel="noopener">
-            <img src="img/work-areyoufeelinglow.jpg" alt="Pink landing page with the title Are you feeling low?" width="960" height="540" loading="lazy">
-            <h3>Are you feeling low?</h3>
-          </a>
-          <p>A small website for those days when you could use a few kind words.</p>
-          <p>One click, one compliment.</p>
-          <p class="tools">Built with HTML, CSS and JavaScript.</p>
-        </article>
-      </div>
+    <!-- end about me -->
+    <!-- start work experience -->
+    <section id="experience">
+        <div class="container">
+            <h2>EXPERIENCE</h2>
+            <div class="experience-ct">
+                <div class="row">
+                    <div class="col-md-6 timeline-label">
+                        <h4>key areas</h4>
+                        <p>front end development, wordpress development and SEO improvement.</p>
+                        <a href="https://pt.linkedin.com/in/marinamarques9" alt="LinkedIn profile" target="_blank">
+                            <div class="button-group-li">
+                                <div class="text-timeline">View on LinkedIn</div>
+                                <div class="icon-li"><span class="fab fa-linkedin" aria-hidden="true"></span></div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-md-6 timeline col-exp">
+                        <div class="timeline-year">
+                            <time datetime="2016">2017</time>
+                            <div class="timeline-experience">
+                                <span class="timeline-circle"></span>
+                                <div class="timeline-experience-img"><img src="img/sherpany.png" alt="Sherpany"></div>
+                                <div class="timeline-experience-info clear-after">
+                                    <h5>Sherpany</h5>
+                                    <div class="timeline-role">Front End Developer</div>
+                                    <p>April 2017 - Present</p>
+                                </div>
+                                <!-- experience-info -->
+                            </div>
+                            <time datetime="2016">2016</time>
+                            <div class="timeline-experience">
+                                <span class="timeline-circle"></span>
+                                <div class="timeline-experience-img"><img src="img/bnp_paribas.png" alt="BNP Paribas"></div>
+                                <div class="timeline-experience-info clear-after">
+                                    <h5>BNP Paribas</h5>
+                                    <div class="timeline-role">Team Manager & Front End Developer</div>
+                                    <p>January 2016 - April 2017</p>
+                                </div>
+                                <!-- experience-info -->
+                            </div>
+                            <!-- experience -->
+                            <time datetime="2015">2015</time>
+                            <div class="timeline-experience">
+                                <span class="timeline-circle"></span>
+                                <div class="timeline-experience-img"><img src="img/bnp_paribas.png" alt="BNP Paribas"></div>
+                                <div class="timeline-experience-info clear-after">
+                                    <h5>BNP Paribas</h5>
+                                    <div class="timeline-role">Front End Developer & Web Administrator</div>
+                                    <p>May 2015 - December 2015</p>
+                                </div>
+                                <!-- experience-info -->
+                            </div>
+                            <!-- experience -->
+                        </div>
+                        <!-- year -->
+                        <div class="timeline-year timeline-year1">
+                            <time datetime="2014">2014</time>
+                            <div class="timeline-experience">
+                                <span class="timeline-circle"></span>
+                                <div class="timeline-experience-img"><img src="img/paginas_amarelas.png" alt="Páginas Amarelas"></div>
+                                <div class="timeline-experience-info clear-after">
+                                    <h5>Páginas Amarelas</h5>
+                                    <div class="timeline-role">Front End Developer & Internal Communication Technician</div>
+                                    <p>March 2014 - May 2015</p>
+                                </div>
+                                <!-- experience-info -->
+                            </div>
+                            <!-- experience -->
+                            <time datetime="2013">2013</time>
+                            <div class="timeline-experience">
+                                <span class="timeline-circle"></span>
+                                <div class="timeline-experience-img"><img src="img/paginas_amarelas.png" alt="Páginas Amarelas"></div>
+                                <div class="timeline-experience-info clear-after">
+                                    <h5>Páginas Amarelas</h5>
+                                    <div class="timeline-role">Jr. Web Developer & Content Producer</div>
+                                    <p>February 2013 - March 2014</p>
+                                </div>
+                                <!-- experience-info -->
+                            </div>
+                            <!-- experience -->
+                        </div>
+                        <!-- year -->
+                    </div>
+                </div>
+                <!-- end row of two columns -->
+            </div>
+            <!-- end experience container of two columns -->
+        </div>
+        <!-- end container experience -->
     </section>
-
-    <section class="white" id="quotes">
-      <h2>Kind words</h2>
-      <p class="intro">A few things people I've worked with have said about me.</p>
-      <div class="quotes">
-        <figure>
-          <blockquote>“Marina is always ready to accomplish the impossible in record time.”</blockquote>
-          <figcaption>Emilien, Marketing department - BNP Paribas</figcaption>
-        </figure>
-        <figure>
-          <blockquote>“She's the fastest person in BNPP! Quick as lightning with robust solutions.”</blockquote>
-          <figcaption>Rogier, Sales department - BNP Paribas</figcaption>
-        </figure>
-        <figure>
-          <blockquote>“She shows real commitment and demonstrates entrepreneurship skills as well as innovation abilities.”</blockquote>
-          <figcaption>Gillian, Manager - BNP Paribas</figcaption>
-        </figure>
-        <figure>
-          <blockquote>“She doesn't give up until she finds a solution for what seems to be impossible.”</blockquote>
-          <figcaption>Ana, Manager - Páginas Amarelas</figcaption>
-        </figure>
-      </div>
-      <h2 class="second-title" id="appearances">Appearances</h2>
-      <p class="intro">A few occasions when I found myself on the other side of a camera or microphone.</p>
-      <div class="cards">
-        <article class="card">
-          <a href="https://www.youtube.com/watch?v=rTDhal3_Q3s" target="_blank" rel="noopener">
-            <img src="img/talk-flag.jpg" alt="FLAG campaign poster with a portrait of Marina" width="960" height="540" loading="lazy">
-            <h3>Success case - FLAG</h3>
-          </a>
-          <p>I was invited to take part in a FLAG campaign, which included a video and posters in the Lisbon metro.</p>
-        </article>
-        <article class="card">
-          <a href="https://www.youtube.com/watch?v=sBWMtmqGkIQ&amp;t=143" target="_blank" rel="noopener">
-            <img src="img/talk-sherpany.jpg" alt="Marina interviewed in the Sherpany office" width="960" height="540" loading="lazy">
-            <h3>What is your passion? - Sherpany</h3>
-          </a>
-          <p>A conversation about my experience working at Sherpany and what I enjoy about what I do.</p>
-        </article>
-        <article class="card">
-          <a href="https://www.flag.pt/webcast/flagtalks-ssoas-da-casa-ep12-com-marina-marques/" target="_blank" rel="noopener">
-            <img src="img/talk-flagtalks.jpg" alt="Video call between Joana Rita Sousa and Marina" width="960" height="540" loading="lazy">
-            <h3>FLAGtalks - 'ssoas da casa</h3>
-          </a>
-          <p>A conversation about my experience as a FLAG student, becoming a frontend developer and the skills involved in the job.</p>
-        </article>
-      </div>
+    <!-- end work experience -->
+    <!-- start work portfolio -->
+    <section id="portfolio">
+        <div class="container-fluid portfolio-ct">
+            <h2>PORTFOLIO</h2>
+            <div class="row">
+                <!-- start portfolio item -->
+                <div class="col-sm-6 col-md-4 grid-portfolio">
+                    <div class="portfolio-item-ct">
+                        <div class="thumbnail">
+                            <img src="img/work-mikashomes.png" alt="Portfolio - MIKA'S HOMES" class="img-responsive">
+                            <div class="textbox-portfolio">
+                                <div class="button-weblink">
+                                    <a href="https://www.mikashomes.com" target="_blank" alt="Portfolio - MIKA'S HOMES"><span class="fas fa-link portfolio-link" aria-hidden="true"></span></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="caption portfolio-details">
+                            <h3>MIKA'S HOMES</h3>
+                            <p>Responsive apartment booking website made with WordPress.<br>
+                                Custom child theme, google maps and apartment filters.</p>
+                            <ul class="portfolio-tags">
+                                <li class="portfolio-tag">WORDPRESS</li>
+                                <li class="portfolio-tag">CHILD THEME</li>
+                                <li class="portfolio-tag">SEO</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <!-- end portfolio item -->
+                <!-- start portfolio item -->
+                <div class="col-sm-6 col-md-4 grid-portfolio">
+                    <div class="portfolio-item-ct">
+                        <div class="thumbnail">
+                            <img src="img/work-mobileapp-react-native.png" alt="Portfolio - MOBILE APP - ARE YOU FEELING LOW?" class="img-responsive">
+                            <div class="textbox-portfolio">
+                                <div class="button-weblink">
+                                    <a href="https://github.com/shvvffle/imfeelinglow-react-native" target="_blank" alt="Portfolio - MOBILE APP - ARE YOU FEELING LOW?"><span class="fas fa-link portfolio-link" aria-hidden="true"></span></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="caption portfolio-details">
+                            <h3>MOBILE APP</h3>
+                            <p>For those rough days - an app that compliments you.<br>
+                                A mobile app with a compliment generator per click.</p>
+                            <ul class="portfolio-tags">
+                                <li class="portfolio-tag">REACT NATIVE</li>
+                                <li class="portfolio-tag">MOBILE APP</li>
+                                <li class="portfolio-tag">iOS / ANDROID</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <!-- end portfolio item -->
+                <!-- start portfolio item -->
+                <div class="col-sm-6 col-md-4 grid-portfolio">
+                    <div class="portfolio-item-ct">
+                        <div class="thumbnail">
+                            <img src="img/work-twitter-extension.png" alt="Portfolio - TWITTER BROWSER EXTENSION FOR GOOGLE CHROME AND FIREFOX" class="img-responsive">
+                            <div class="textbox-portfolio">
+                                <div class="button-weblink">
+                                    <a href="https://github.com/shvvffle/browser-extension-hide-suggested-activity-tweets" alt="Portfolio - TWITTER BROWSER EXTENSION FOR GOOGLE CHROME AND FIREFOX" target="_blank"><span class="fas fa-link portfolio-link" aria-hidden="true"></span></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="caption portfolio-details">
+                            <h3>TWITTER IMPROVEMENT</h3>
+                            <p>Browser extension (Google Chrome/Firefox) for Twitter that improves your feed by hiding <i>'User X liked this'</i>.
+                            </p>
+                            <ul class="portfolio-tags">
+                                <li class="portfolio-tag">BROWSER EXTENSION</li>
+                                <li class="portfolio-tag">GOOGLE CHROME</li>
+                                <li class="portfolio-tag">FIREFOX</li>
+                                <li class="portfolio-tag">TWITTER</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <!-- end portfolio item -->
+                <!-- start portfolio item -->
+                <div class="col-sm-6 col-md-4 grid-portfolio">
+                    <div class="portfolio-item-ct">
+                        <div class="thumbnail">
+                            <img src="img/work-areyoufeelinglow.png" alt="Portfolio - ARE YOU FEELING LOW?" class="img-responsive">
+                            <div class="textbox-portfolio">
+                                <div class="button-weblink">
+                                    <a href="https://shvvffle.github.io/areyoufeelinglow/" target="_blank" alt="Portfolio - ARE YOU FEELING LOW?"><span class="fas fa-link portfolio-link" aria-hidden="true"></span></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="caption portfolio-details">
+                            <h3>ARE YOU FEELING LOW?</h3>
+                            <p>For those rough days - a compliment per click.<br>
+                                Landing page with a compliment generator.</p>
+                            <ul class="portfolio-tags">
+                                <li class="portfolio-tag">HTML5 / CSS3</li>
+                                <li class="portfolio-tag">BOOTSTRAP</li>
+                                <li class="portfolio-tag">JAVASCRIPT</li>
+                                <li class="portfolio-tag">SEO</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <!-- end portfolio item -->
+                <!-- start portfolio item -->
+                <div class="col-sm-6 col-md-4 grid-portfolio">
+                    <div class="portfolio-item-ct">
+                        <div class="thumbnail">
+                            <img src="img/work-personalWebsite.png" alt="Portfolio - PERSONAL WEBSITE" class="img-responsive">
+                            <div class="textbox-portfolio">
+                                <div class="button-weblink">
+                                    <a href="https://github.com/shvvffle/marinamarques.pt" target="_blank" alt="Portfolio - PERSONAL WEBSITE"><span class="fas fa-link portfolio-link" aria-hidden="true"></span></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="caption portfolio-details">
+                            <h3>PERSONAL WEBSITE</h3>
+                            <p>Responsive personal/portfolio website. The source code is available at both <a href="https://codepen.io/shvvffle/pen/bwpAEm" target="_blank">Codepen</a> and <a href="https://github.com/shvvffle/marinamarques.pt" target="_blank">Github</a> and has been used by over 300 people.</p>
+                            <ul class="portfolio-tags">
+                                <li class="portfolio-tag">HTML5 / CSS3</li>
+                                <li class="portfolio-tag">BOOTSTRAP</li>
+                                <li class="portfolio-tag">JAVASCRIPT</li>
+                                <li class="portfolio-tag">SEO</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <!-- end portfolio item -->
+            </div>
+            <!-- end row portfolio -->
+        </div>
+        <!-- end container portfolio -->
     </section>
-  </main>
-
-  <footer id="contact">
-    <h2>Say hello</h2>
-    <p>Happy to talk about engineering, product, side projects or a good film you've watched recently.</p>
-    <a class="email" href="mailto:9.marques.marina@gmail.com">9.marques.marina@gmail.com</a>
-    <ul>
-      <li><a href="https://github.com/shvvffle">GitHub</a></li>
-      <li><a href="https://pt.linkedin.com/in/marinamarques9">LinkedIn</a></li>
-      <li><a href="https://codepen.io/shvvffle/">CodePen</a></li>
-      <li><a href="assets/Marina-Marques_CV.pdf" download>Download CV</a></li>
-    </ul>
-  </footer>
-
-  <script src="js/main.js"></script>
+    <!-- end work portfolio -->
+    <!-- start services -->
+    <section id="services">
+        <div class="container">
+            <h2>WHAT DO YOU NEED?</h2>
+            <div class="row">
+                <div class="ct-services">
+                    <div class="col-md-4 services-item">
+                        <div class="rotate">
+                            <span class="fas fa-code" aria-hidden="true"></span>
+                        </div>
+                        <h3>Front End Development</h3>
+                        <p>Development of responsive websites, cross-browser and cross-platform testing.</p>
+                    </div>
+                    <div class="col-md-4 services-item">
+                        <div class="rotate">
+                            <span class="fab fa-wordpress fa-wrapper" aria-hidden="true"></span>
+                        </div>
+                        <h3>Wordpress Development</h3>
+                        <p>Custom development (website, theme & plugin), hosting and maintenance.</p>
+                    </div>
+                    <div class="col-md-4 services-item">
+                        <div class="rotate">
+                            <span class="fas fa-chart-line" aria-hidden="true"></span>
+                        </div>
+                        <h3>Search Engine Optimization</h3>
+                        <p>Increase your visibility across all major search engines & local search with SEO techniques.</p>
+                    </div>
+                </div>
+                <!-- end row of services -->
+            </div>
+            <!-- end row services section -->
+        </div>
+        <!-- end div services section -->
+    </section>
+    <!-- end services -->
+    <!-- start appearances -->
+    <section id="appearances">
+        <div class="container-fluid appearances-ct">
+            <h2>APPEARANCES</h2>
+            <div class="row">
+                <!-- start appearance item -->
+                <div class="col-sm-6 col-md-4 grid-appearances">
+                    <div class="appearances-item-ct">
+                        <div class="thumbnail">
+                            <img src="img/marina_marques_flag.png" alt="Success Case - FLAG Lisboa" class="img-responsive">
+                            <div class="textbox-appearances js-flag">
+                                <div id="video" class="lightbox">
+                                    <div class="lightbox-container">
+                                        <div class="lightbox-content">
+                                            <div class="video-container">
+                                                <iframe id="youtube" width="960" height="540" src="https://www.youtube.com/embed/rTDhal3_Q3s?showinfo=0" frameborder="0" allowfullscreen></iframe>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="caption appearances-details">
+                            <h3>SUCCESS CASE - FLAG</h3>
+                            <p>I was invited by FLAG (the school where I finished my Web and Mobile Development course with an average of 18(/20)) to take part in their publicity campaign.</p>
+                            <p>The campaign was focused on success cases - print (outdoors in the Lisbon subway) and digital (video).</p>
+                            <p>I was chosen to give my testimonial regarding my experience as a front-end developer.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- end appearance item -->
+                <!-- start appearance item -->
+                <div class="col-sm-6 col-md-4 grid-appearances">
+                    <div class="appearances-item-ct">
+                        <div class="thumbnail">
+                            <img src="img/marina_marques_sherpany.png" alt="What is your passion? Sherpany" class="img-responsive">
+                            <div class="textbox-appearances js-sherpany">
+                                <div id="video" class="lightbox">
+                                    <div class="lightbox-container">
+                                        <div class="lightbox-content">
+                                            <div class="video-container">
+                                                <iframe id="youtubeSherpany" width="960" height="540" src="https://www.youtube.com/embed/sBWMtmqGkIQ?start=143" frameborder="0" allowfullscreen></iframe>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="caption appearances-details">
+                            <h3>WHAT IS YOUR PASSION? - SHERPANY</h3>
+                            <p>I was invited by Sherpany to give my feedback on how it feels to be a part of this family.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- end appearance item -->
+                <!-- start appearance item -->
+                <div class="col-sm-6 col-md-4 grid-appearances">
+                    <div class="appearances-item-ct">
+                        <div class="thumbnail">
+                            <a href="https://www.flag.pt/webcast/flagtalks-ssoas-da-casa-ep12-com-marina-marques/" target="_blank"><img src="img/marina_marques_flag_talks.png" alt="FLAGTALKS ´SSOAS DA CASA" class="img-responsive"></a>
+                        </div>
+                        <div class="caption appearances-details">
+                            <h3>FLAGTALKS - ´SSOAS DA CASA</h3>
+                            <p>I was invited by FLAG to share my experience as a student in one of their courses and to discuss the necessary skills to thrive as a front-end developer.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- end appearance item -->
+            </div>
+            <!-- end row appearances -->
+        </div>
+        <!-- end container appearances -->
+    </section>
+    <!-- end appearances -->
+    <!-- start testimionals -->
+    <section id="testimionals">
+        <div class="testimionals-bg">
+            <div class="container testimionals-bg-opacity">
+                <h2>WHAT CLIENTS HAVE SAID</h2>
+                <div><span class="fas fa-quote-left quotes" aria-hidden="true"></span>
+                </div>
+                <div id="slider-testimionals" class="carousel slide" data-ride="carousel">
+                    <!-- indicators dot nav -->
+                    <ol class="carousel-indicators">
+                        <li data-target="#slider-testimionals" data-slide-to="0" class="active"></li>
+                        <li data-target="#slider-testimionals" data-slide-to="1"></li>
+                        <li data-target="#slider-testimionals" data-slide-to="2"></li>
+                        <li data-target="#slider-testimionals" data-slide-to="3"></li>
+                    </ol>
+                    <!-- wrapper for slides -->
+                    <div class="carousel-inner" role="listbox">
+                        <!-- start first testimional -->
+                        <div class="item active">
+                            <div class="row">
+                                <div class="col-md-6 col-md-offset-3">
+                                    <div class="carousel-caption">
+                                        <p>Marina is always ready to accomplish the impossible in record time.</p>
+                                        <p class="client">Emilien, Marketing department - BNP Paribas</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- end first testimional -->
+                        <!-- start second testimional -->
+                        <div class="item">
+                            <div class="row">
+                                <div class="col-md-6 col-md-offset-3">
+                                    <div class="carousel-caption">
+                                        <p>She's the fastest person in BNPP! Quick as lightning with robust solutions.</p>
+                                        <p class="client">Rogier, Sales department - BNP Paribas</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- end second testimional -->
+                        <!-- start third testimional -->
+                        <div class="item">
+                            <div class="row">
+                                <div class="col-md-6 col-md-offset-3">
+                                    <div class="carousel-caption">
+                                        <p>She shows real commitment and demonstrates entrepreneurship skills as well as innovation abilities.</p>
+                                        <p class="client">Gillian, Manager - BNP Paribas</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- end third testimional -->
+                        <!-- start fourth and last testimional -->
+                        <div class="item">
+                            <div class="row">
+                                <div class="col-md-6 col-md-offset-3">
+                                    <div class="carousel-caption">
+                                        <p>She doesn't give up until she finds a solution for what seems to be impossible.</p>
+                                        <p class="client">Ana, Manager - Páginas Amarelas</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- end fourth and last testimional -->
+                    </div>
+                    <!-- end carousel -->
+                </div>
+                <!-- end slider bootstrap -->
+            </div>
+        </div>
+        <!-- end div container testimionals -->
+    </section>
+    <!-- end testimionals -->
+    <!-- start footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="row">
+                <h2>CONTACT</h2>
+                <p class="js-email" data-tooltip="Click to copy to clipboard!">You can contact me at: <span>9.marques.marina@gmail.com</span></p>
+                <br>
+                <div class="social">
+                    <a href="http://codepen.io/shvvffle/" target="_blank" alt="CodePen profile"><span class="fab fa-codepen" aria-hidden="true"></span></a>
+                    <a href="https://pt.linkedin.com/in/marinamarques9" target="_blank" alt="LinkedIn profile"><span class="fab fa-linkedin" aria-hidden="true" </i> </a> <a href="https://github.com/shvvffle" target="_blank" alt="GitHub profile"><span class="fab fa-github" aria-hidden="true"></span></a>
+                </div>
+                <p id="copyright"></p>
+            </div>
+            <!-- end row contact -->
+        </div>
+        <!-- end container footer section -->
+    </footer>
+    <!-- end footer -->
+    <!-- start cookie disclaimer -->
+    <div class="notice">
+        <p><strong>Cookie Notice:</strong> I'm using cookies. By using my website you consent to these cookies.</p>
+    </div>
+    <!-- end cookie disclaimer -->
+    <!--
+    Please do not claim this website as your own. You don't have to give me credit but DON'T claim it's your code. 
+    When you use this as a base for your website please remove all tracking (Google Analytics, Heap).
+     -->
+    <!-- scripts -->
+    <script src="js/jquery-3.1.1.min.js"></script>
+    <script src="js/jquery.easing.min.js"></script>
+    <!-- my JS -->
+    <script src="js/main.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <!-- Preloader -->
+    <script type="text/javascript">
+    jQuery.noConflict();
+    (function($) {
+        $(window).on('load', function() { // makes sure the whole site is loaded
+            $('#status').fadeOut(); // will first fade out the loading animation
+            $('#preloader').delay(200).fadeOut('slow'); // will fade out the white DIV that covers the website.
+        });
+    })(jQuery);
+    </script>
+    <!-- end Preloader -->
+    <!-- hello typer start -->
+    <script type="text/javascript">
+    window.onload = function() {
+        var elements = document.getElementsByClassName('txt-rotate');
+        for (var i = 0; i < elements.length; i++) {
+            var toRotate = elements[i].getAttribute('data-rotate');
+            var period = elements[i].getAttribute('data-period');
+            if (toRotate) {
+                new TxtRotate(elements[i], JSON.parse(toRotate), period);
+            }
+        }
+        // INJECT CSS
+        var css = document.createElement("style");
+        css.type = "text/css";
+        css.innerHTML = ".txt-rotate > .wrap { border-right: 10px solid #40E0D0 }";
+        document.body.appendChild(css);
+    };
+    </script>
+    <!-- hello typer end -->
+    <!-- google analytics start -->
+    <script>
+    (function(b, o, i, l, e, r) {
+        b.GoogleAnalyticsObject = l;
+        b[l] || (b[l] =
+            function() {
+                (b[l].q = b[l].q || []).push(arguments)
+            });
+        b[l].l = +new Date;
+        e = o.createElement(i);
+        r = o.getElementsByTagName(i)[0];
+        e.src = 'https://www.google-analytics.com/analytics.js';
+        r.parentNode.insertBefore(e, r)
+    }(window, document, 'script', 'ga'));
+    ga('create', 'UA-62476454-1', 'auto');
+    ga('send', 'pageview');
+    </script>
+    <!-- google analytics end  -->
 </body>
 
 </html>
