@@ -9,7 +9,7 @@ When you use this as a base for your website please remove all tracking (Heap).
 
 <h2>How it works</h2>
 Plain HTML, CSS and JavaScript, with no build step and no dependencies. Open <code>index.html</code> in a browser.<br>
-The castle is drawn as SVG in <code>js/main.js</code>. Every brick belongs to a stage from 1 to 5, and every stage is one job.
+The castle is drawn as SVG in <code>js/main.js</code>. Every brick belongs to a stage from 1 to 5, and <code>JOBS</code> says which stages each job adds.
 
 <h2>Resources</h2>
 <ul>
