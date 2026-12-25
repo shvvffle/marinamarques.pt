@@ -50,7 +50,7 @@ nav { justify-content: space-between; gap: 8px 32px; }
 nav ul { gap: 0 30px; font-weight: 700; }
 nav ul a { display: block; padding: 9px 0; text-decoration: none; }
 nav ul a:hover { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 6px; }
-.logo img { width: 78px; }
+.logo img { width: auto; height: 64px; }
 .hero-body { display: flex; flex-wrap: wrap; align-items: center; gap: 24px 40px; padding-top: 28px; }
 .hero-text { flex: 1 1 min(520px, 100%); min-width: 0; }
 .hero-castle { flex: 1 1 min(560px, 100%); width: 0; min-width: 0; }
