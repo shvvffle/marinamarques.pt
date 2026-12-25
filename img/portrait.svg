@@ -1,12 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 460" stroke-linecap="round" stroke-linejoin="round">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="40 14 400 400" stroke-linecap="round" stroke-linejoin="round">
   <path fill="#9AD0EE" d="M0 0h460v460H0z"/>
-  <ellipse cx="230" cy="432" rx="136" ry="9" fill="#16233B" opacity=".18"/>
-
-  <!-- skateboard -->
-  <path fill="#8E97A3" d="M148 402h34l-6 14h-22zM278 402h34l-6 14h-22z"/>
-  <g fill="#FFF1C9" stroke="#16233B" stroke-width="3"><circle cx="152" cy="420" r="11"/><circle cx="178" cy="420" r="11"/><circle cx="282" cy="420" r="11"/><circle cx="308" cy="420" r="11"/></g>
-  <path fill="none" stroke="#16705A" stroke-width="13" d="M92 382q12 15 32 15h212q20 0 32-15"/>
-  <path fill="none" stroke="#5FA36A" stroke-width="5" d="M94 379q12 14 31 14h210q19 0 31-14"/>
+  <ellipse cx="230" cy="393" rx="82" ry="8" fill="#16233B" opacity=".18"/>
 
   <!-- legs -->
   <path fill="#343A4A" d="M176 306h52v66h-52zM232 306h52v66h-52z"/>
@@ -19,29 +13,24 @@
   <path fill="none" stroke="#FFC61A" stroke-width="29" d="M294 232 326 200"/>
   <path fill="none" stroke="#E5AC00" stroke-width="7" d="M306 237 334 209"/>
   <g fill="none" stroke="#16233B" stroke-width="2.6"><path fill="#16233B" stroke-width="1" d="m299 216 19 21-5 5-19-21z"/><path fill="#16233B" stroke-width="1" d="m306 211 14 0-4 10z"/></g>
-  <path fill="none" stroke="#23262F" stroke-width="34" d="M262 212 288 236"/>
+  <path fill="none" stroke="#D9DEE6" stroke-width="34" d="M262 212 288 236"/>
 
   <!-- lowered arm, on the left -->
   <path fill="none" stroke="#FFC61A" stroke-width="29" d="M172 236 146 274"/>
   <path fill="none" stroke="#E5AC00" stroke-width="7" d="M182 244 157 281"/>
   <g fill="none" stroke="#16233B" stroke-width="2.6"><path fill="#16233B" stroke-width="1" d="m161 233 22 15-5 8-23-15zM150 248l22 15-13 1z"/><path d="M143 262q6 7 14 11"/></g>
-  <path fill="none" stroke="#23262F" stroke-width="34" d="M198 212 174 236"/>
+  <path fill="none" stroke="#E9ECF1" stroke-width="34" d="M198 212 174 236"/>
 
   <!-- watch -->
   <path fill="none" stroke="#1B1F2A" stroke-width="9" stroke-linecap="butt" d="m313 196 20 21"/>
   <rect x="-8" y="-9" width="16" height="18" rx="4" fill="#1B1F2A" stroke="#8E97A3" stroke-width="2" transform="translate(323 206) rotate(45)"/>
 
-  <!-- t-shirt with the castle -->
-  <path fill="#2D313C" d="M196 194h68q8 0 10 9l14 87H172l14-87q2-9 10-9z"/>
-  <path fill="#1E212A" d="M254 194h10q8 0 10 9l14 87h-20z"/>
+  <!-- white t-shirt -->
+  <path fill="#fff" d="M196 194h68q8 0 10 9l14 87H172l14-87q2-9 10-9z"/>
+  <path fill="#D9DEE6" d="M254 194h10q8 0 10 9l14 87h-20z"/>
   <path fill="#FFC61A" d="M210 194h40q-4 15-20 15t-20-15z"/>
-  <g transform="translate(203 219) scale(.86)"><path fill="#FFF1C9" d="M28 4h4v20h-4z"/><path fill="#FFC61A" d="M32 4h24l-6 6 6 6H32z"/><path fill="#E23D25" d="M8 24h12v8h6v-8h12v8h6v-8h12v36H8z"/><path fill="#2D313C" d="M24 60V48a8 8 0 0 1 16 0v12z"/></g>
 
-  <!-- laptop -->
-  <path fill="#C9CED6" stroke="#8E97A3" stroke-width="2" d="M44 236h92a6 6 0 0 1 6 6v58H38v-58a6 6 0 0 1 6-6z"/>
-  <path fill="#16233B" d="M46 244h88v48H46z"/>
-  <g fill="none" stroke-width="4"><path stroke="#FFC61A" d="M54 254h22"/><path stroke="#9AD0EE" d="M84 254h26M62 264h18"/><path stroke="#fff" d="M88 264h30"/><path stroke="#5FA36A" d="M62 274h34"/><path stroke="#FFC61A" d="M54 284h12"/></g>
-  <path fill="#E4E7EB" stroke="#8E97A3" stroke-width="2" d="M28 300h124l-5 9H33z"/>
+  <!-- lowered hand -->
   <path fill="none" stroke="#E5AC00" stroke-width="15" d="M136 316a14 14 0 1 1 18-14"/>
   <path fill="none" stroke="#FFC61A" stroke-width="12" d="M136 315a14 14 0 1 1 18-14"/>
 
