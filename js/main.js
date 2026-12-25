@@ -4,7 +4,8 @@ When you use this as a base for your website please remove the tracking (Heap) i
 */
 
 // The castle is a map of 1x1 bricks, drawn as isometric SVG paths.
-// Every brick belongs to a stage from 1 to 5, and every stage is one job.
+// Every brick belongs to a stage from 1 to 5. The hero builds them one by one,
+// and each job in the experience section adds the stages listed in JOBS.
 (function () {
   const U = 20, HZ = 17, INK = '#16233B';
   const COLORS = { base: '#5FA36A', pa: '#FFC61A', bnp: '#1E9A78', shp: '#E23D25', ai: '#2F6FD0' };
@@ -42,14 +43,14 @@ When you use this as a base for your website please remove the tracking (Heap) i
       out.push({ d: `M${a} ${t}a${rx} ${ry} 0 0 0 ${2 * rx} 0a${rx} ${ry} 0 0 0 ${-2 * rx} 0z`, f: mix(c, '#ffffff', 0.22), s, w });
     };
     if (opt.base) {
-      const b = opt.pale && opt.now !== 1 ? mix(COLORS.base, '#ffffff', 0.55) : COLORS.base, s = mix(b, '#000000', 0.25);
+      const b = opt.pale && !opt.now.includes(1) ? mix(COLORS.base, '#ffffff', 0.55) : COLORS.base, s = mix(b, '#000000', 0.25);
       out.push({ d: poly([10, 0, 0], [10, 10, 0], [10, 10, -0.6], [10, 0, -0.6]), f: mix(b, '#000000', 0.32), s, w: 0.6 });
       out.push({ d: poly([0, 10, 0], [10, 10, 0], [10, 10, -0.6], [0, 10, -0.6]), f: mix(b, '#000000', 0.16), s, w: 0.6 });
       out.push({ d: poly([0, 0, 0], [10, 0, 0], [10, 10, 0], [0, 10, 0]), f: b, s, w: 0.6 });
       for (let x = 0; x < 10; x++) for (let y = 0; y < 10; y++) if (!has(x, y, 0)) stud(x, y, 0, b, s, 0.4);
     }
     [...cells.values()].sort((a, b) => a.x + a.y - b.x - b.y || a.z - b.z).forEach(({ x, y, z, c, st }) => {
-      const fresh = opt.pale && st === opt.now;
+      const fresh = opt.pale && opt.now.includes(st);
       const col = opt.pale && !fresh ? mix(COLORS[c], '#ffffff', 0.6) : COLORS[c];
       const s = fresh ? INK : mix(col, '#000000', 0.3), w = fresh ? 1.1 : 0.6;
       const F = (d, f) => out.push({ d, f, s: opt.seamless ? f : s, w });
@@ -67,7 +68,8 @@ When you use this as a base for your website please remove the tracking (Heap) i
   const ALL = castleCells();
   const upTo = (n) => new Map([...ALL].filter(([, c]) => c.st <= n));
   const COVERS = [0, 1, 2, 3, 4, 5].map((n) => render(upTo(n), { base: true, flag: n === 5 }));
-  const STEPS = [1, 2, 3, 4, 5].map((n) => render(upTo(n), { base: true, pale: true, now: n, flag: n === 5 }));
+  const JOBS = [[1, 2], [3, 4], [5]];
+  const STEPS = JOBS.map((now) => render(upTo(Math.max(...now)), { base: true, pale: true, now, flag: now.includes(5) }));
   const brick = (w, d, c) => { const m = new Map(); for (let x = 0; x < w; x++) for (let y = 0; y < d; y++) m.set(x + ',' + y + ',0', { x, y, z: 0, c, st: 1 }); return render(m, { seamless: true }); };
 
   // Bricks for "What's in the box": width, depth, color
