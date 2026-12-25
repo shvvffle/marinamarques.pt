@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="40 14 400 400" stroke-linecap="round" stroke-linejoin="round">
+  <path fill="#9AD0EE" d="M0 0h460v460H0z"/>
+  <ellipse cx="230" cy="393" rx="82" ry="8" fill="#16233B" opacity=".18"/>
+
+  <!-- legs -->
+  <path fill="#343A4A" d="M176 306h52v66h-52zM232 306h52v66h-52z"/>
+  <path fill="#242936" d="M216 306h12v66h-12zM272 306h12v66h-12z"/>
+  <path fill="#fff" d="M172 370h56v23h-56zM232 370h56v23h-56z"/>
+  <path fill="#16233B" d="M172 366h56v9h-56zM232 366h56v9h-56z"/>
+  <path fill="#1B1F2A" d="M173 290h114v18H173z"/>
+
+  <!-- raised arm, on the right -->
+  <path fill="none" stroke="#FFC61A" stroke-width="29" d="M294 232 326 200"/>
+  <path fill="none" stroke="#E5AC00" stroke-width="7" d="M306 237 334 209"/>
+  <g fill="none" stroke="#16233B" stroke-width="2.6"><path fill="#16233B" stroke-width="1" d="m299 216 19 21-5 5-19-21z"/><path fill="#16233B" stroke-width="1" d="m306 211 14 0-4 10z"/></g>
+  <path fill="none" stroke="#D9DEE6" stroke-width="34" d="M262 212 288 236"/>
+
+  <!-- lowered arm, on the left -->
+  <path fill="none" stroke="#FFC61A" stroke-width="29" d="M172 236 146 274"/>
+  <path fill="none" stroke="#E5AC00" stroke-width="7" d="M182 244 157 281"/>
+  <g fill="none" stroke="#16233B" stroke-width="2.6"><path fill="#16233B" stroke-width="1" d="m161 233 22 15-5 8-23-15zM150 248l22 15-13 1z"/><path d="M143 262q6 7 14 11"/></g>
+  <path fill="none" stroke="#E9ECF1" stroke-width="34" d="M198 212 174 236"/>
+
+  <!-- watch -->
+  <path fill="none" stroke="#1B1F2A" stroke-width="9" stroke-linecap="butt" d="m313 196 20 21"/>
+  <rect x="-8" y="-9" width="16" height="18" rx="4" fill="#1B1F2A" stroke="#8E97A3" stroke-width="2" transform="translate(323 206) rotate(45)"/>
+
+  <!-- white t-shirt -->
+  <path fill="#fff" d="M196 194h68q8 0 10 9l14 87H172l14-87q2-9 10-9z"/>
+  <path fill="#D9DEE6" d="M254 194h10q8 0 10 9l14 87h-20z"/>
+  <path fill="#FFC61A" d="M210 194h40q-4 15-20 15t-20-15z"/>
+
+  <!-- lowered hand -->
+  <path fill="none" stroke="#E5AC00" stroke-width="15" d="M136 316a14 14 0 1 1 18-14"/>
+  <path fill="none" stroke="#FFC61A" stroke-width="12" d="M136 315a14 14 0 1 1 18-14"/>
+
+  <!-- red brick in the raised hand -->
+  <g stroke="#A32C1B" stroke-width="1.5"><path fill="#C73621" d="M316 134h18v12h-18zM346 134h18v12h-18z"/><path fill="#E23D25" d="M308 144h64v32h-64z"/><path fill="#C73621" d="M308 168h64v8h-64z"/></g>
+  <path fill="none" stroke="#E5AC00" stroke-width="15" d="M326 174a15 15 0 1 0 28 1"/>
+  <path fill="none" stroke="#FFC61A" stroke-width="12" d="M326 173a15 15 0 1 0 28 1"/>
+
+  <!-- head -->
+  <path fill="#E5AC00" d="M206 176h48v19q-24 8-48 0z"/>
+  <rect x="176" y="86" width="108" height="98" rx="25" fill="#FFC61A"/>
+  <path fill="#E5AC00" d="M262 86q22 3 22 25v48q0 25-25 25h-12q24-5 24-30V98z"/>
+  <path fill="#FFC61A" d="M282 128q13-4 13 10 0 13-13 13z"/><path fill="none" stroke="#E5AC00" stroke-width="3" d="M285 134q5 0 4 8"/>
+  <circle cx="288" cy="156" r="8" fill="#fff" stroke="#8E97A3" stroke-width="1.5"/><circle cx="288" cy="156" r="2.8" fill="#16233B"/>
+  <g fill="#16233B"><ellipse cx="207" cy="135" rx="6" ry="7"/><ellipse cx="247" cy="135" rx="6" ry="7"/></g>
+  <g fill="#fff"><circle cx="209" cy="132" r="2"/><circle cx="249" cy="132" r="2"/></g>
+  <path fill="none" stroke="#5A4332" stroke-width="5" d="M196 120q10-4 20 1M238 117q10-7 21 1"/>
+  <path fill="none" stroke="#16233B" stroke-width="4" d="M209 157q22 9 41-5M248 148q4 1 5 6"/>
+  <path fill="none" stroke="#E5AC00" stroke-width="3.5" d="M220 169q8 3 16 0"/>
+
+  <!-- bleached hair under the red beanie -->
+  <path fill="#F6ECCB" d="M174 104h12v28q-6 4-10-2zM275 104h12l-1 28q-7 3-9-4z"/>
+  <g transform="translate(0 -7)">
+  <path fill="#E23D25" d="M176 98q-4-60 54-62 58 2 54 62z"/>
+  <path fill="#B32512" d="M256 41q32 12 28 57h-20q4-34-8-57z"/>
+  <g fill="none" stroke="#B32512" stroke-width="3"><path d="M192 84q0-26 14-40M210 82q0-28 9-42M230 82V40M250 82q0-28-9-42"/></g>
+  <rect x="168" y="82" width="124" height="32" rx="9" fill="#E23D25"/>
+  <path fill="#B32512" d="M264 82h19q9 0 9 9v14q0 9-9 9h-19z"/>
+  <g stroke="#B32512" stroke-width="3"><path d="M182 88v20M196 88v20M210 88v20M224 88v20M238 88v20M252 88v20"/></g>
+  <path fill="none" stroke="#8E1C0D" stroke-width="2" d="M172 82h116"/>
+  </g>
+</svg>
